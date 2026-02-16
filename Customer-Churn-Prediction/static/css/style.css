@@ -1,0 +1,37 @@
+/* ===== Page background ===== */
+[data-testid="stAppViewContainer"] {
+    background-color: #e8f0fe; /* Light blue */
+}
+
+/* ===== Centered title ===== */
+.main-header {
+    text-align: center;
+    font-size: 2.8em;
+    color: #0047ab; /* Blue */
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* ===== Selectbox label styling ===== */
+div[data-testid="stSelectbox"] label {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #0047ab; /* Blue label color */
+}
+
+/* ===== Selectbox input area ===== */
+div[data-testid="stSelectbox"] div[role="combobox"] {
+    background-color: white !important;
+    border-radius: 6px;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+}
+
+/* ===== Number input label styling ===== */
+div[data-testid="stNumberInput"] label {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #0047ab; /* Same blue as selectbox label */
+}
+
+
